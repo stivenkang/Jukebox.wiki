@@ -1,4 +1,4 @@
-Feature List
+# Feature List
 ---
 Jukebox, a Spotify clone, is a music streaming service that provides users access to 
 
