@@ -7,7 +7,6 @@ Jukebox, a Spotify clone, is a music streaming service that provides users acces
 ### 2. User Authentication (3 days)
 - Users can sign up, sign in, log out
 - Users can demo the site
-- Users can't use certain features without logging in
 
 ### 3. Stream music (3 days)
 - Users can search for a specific song and play that song
