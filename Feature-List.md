@@ -1,15 +1,16 @@
 Jukebox, a spotify clone, is a music streaming service that provides users access to 
 
-1. Hosting
+### 1. Hosting
+- asdf
 
-2. 
+### 2. 
 
-3. 
+### 3. 
 
-4. 
+### 4. 
 
-5. 
+### 5. 
 
-6. 
+### 6. 
 
-7. Production README (0.5 days)
+### 7. Production README (0.5 days)
