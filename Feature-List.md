@@ -1,3 +1,5 @@
+Feature List
+---
 Jukebox, a Spotify clone, is a music streaming service that provides users access to 
 
 ### 1. Hosting on onRender
